@@ -10,6 +10,7 @@
   <a href="https://pocketgull.com"><img src="https://img.shields.io/badge/Enterprise_%26_Commons-pocketgull.com-4f46e5?style=for-the-badge" alt="PocketGull.com"></a>
   <a href="https://journal.pocketgull.com"><img src="https://img.shields.io/badge/ISSN_Serial-journal.pocketgull.com-0d9488?style=for-the-badge" alt="Journal"></a>
   <a href="https://font.pocketgull.app"><img src="https://img.shields.io/badge/Typefoundry-font.pocketgull.app-18181b?style=for-the-badge" alt="Typefoundry"></a>
+  <a href="https://philgear.dev/store#typeface-foundry"><img src="https://img.shields.io/badge/Licensing_%26_Grants-philgear.dev%2Fstore-0f766e?style=for-the-badge" alt="Licensing and Grants"></a>
   <a href="https://huggingface.co/philgear"><img src="https://img.shields.io/badge/Hugging_Face-Models_%26_Spaces-ffd21e?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
   <a href="https://doi.org/10.5281/zenodo.20647514"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20647514-blue?style=for-the-badge" alt="DOI"></a>
   <a href="https://github.com/pocketgull-app/pocketgull/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-10b981?style=for-the-badge" alt="Apache 2.0"></a>
@@ -71,5 +72,6 @@
 ---
 
 <p align="center">
-  <sub>© 2026 PocketGull LLC &amp; <a href="https://orcid.org/0009-0008-1372-5381">Phillip Gear</a> · Portland, Oregon · <a href="mailto:dpo@pocketgull.app">dpo@pocketgull.app</a> · Distributed under the Apache-2.0 License.</sub>
+  <sub>© 2026 PocketGull LLC &amp; <a href="https://orcid.org/0009-0008-1372-5381">Phillip Gear</a> · Portland, Oregon · <a href="https://philgear.dev/store">Licensing, Stripe Foundry &amp; Grants</a> · <a href="mailto:dpo@pocketgull.app">dpo@pocketgull.app</a> · Distributed under the Apache-2.0 License.</sub>
 </p>
+
