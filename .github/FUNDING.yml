@@ -2,7 +2,6 @@
 # Organization-wide GitHub Sponsor configuration for PocketGull LLC
 # Direct Stripe font licensing, institutional grants, and open clinical R&D support.
 custom:
-  - https://philgear.dev/store#typeface-foundry
-  - https://philgear.dev/store
-  - https://buy.stripe.com/00w8wO66mbRVgd92aq1oI00
-  - https://www.paypal.com/donate/?hosted_button_id=UZRCA43ELSJRE
+  - https://font.pocketgull.app/artisan_foundry.html
+  - https://font.pocketgull.app/commercial.html
+  - https://pocketgull.com

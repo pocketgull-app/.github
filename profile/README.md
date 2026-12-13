@@ -1,8 +1,8 @@
-# <p align="center">🕊️ PocketGull — Sovereign Clinical Intelligence Ecosystem</p>
+# <p align="center">🕊️ PocketGull — Sovereign Clinical Intelligence &amp; Open-Source Typefoundry</p>
 
 <p align="center">
   <strong>Insight Beneath the Surface.</strong><br/>
-  Evidence-grounded clinical decision support, live multimodal voice consults, Tri-Paradigm salutogenic care trajectories, and zero-PHI edge computing powered by Google Gemini &amp; Gemma 4.
+  Evidence-grounded clinical decision support, live multimodal voice consults, salutogenic care trajectories, zero-PHI edge computing, and optotypically calibrated open-source clinical typography.
 </p>
 
 <p align="center">
@@ -10,68 +10,44 @@
   <a href="https://pocketgull.com"><img src="https://img.shields.io/badge/Enterprise_%26_Commons-pocketgull.com-4f46e5?style=for-the-badge" alt="PocketGull.com"></a>
   <a href="https://journal.pocketgull.com"><img src="https://img.shields.io/badge/ISSN_Serial-journal.pocketgull.com-0d9488?style=for-the-badge" alt="Journal"></a>
   <a href="https://font.pocketgull.app"><img src="https://img.shields.io/badge/Typefoundry-font.pocketgull.app-18181b?style=for-the-badge" alt="Typefoundry"></a>
-  <a href="https://philgear.dev/store#typeface-foundry"><img src="https://img.shields.io/badge/Licensing_%26_Grants-philgear.dev%2Fstore-0f766e?style=for-the-badge" alt="Licensing and Grants"></a>
-  <a href="https://huggingface.co/philgear"><img src="https://img.shields.io/badge/Hugging_Face-Models_%26_Spaces-ffd21e?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
-  <a href="https://doi.org/10.5281/zenodo.20647514"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20647514-blue?style=for-the-badge" alt="DOI"></a>
-  <a href="https://github.com/pocketgull-app/pocketgull/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-10b981?style=for-the-badge" alt="Apache 2.0"></a>
+  <a href="https://font.pocketgull.app/commercial.html"><img src="https://img.shields.io/badge/Licensing_%26_Enterprise-font.pocketgull.app-0f766e?style=for-the-badge" alt="Licensing and Enterprise"></a>
+  <a href="https://doi.org/10.5281/zenodo.22309379"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22309379-blue?style=for-the-badge" alt="Zenodo DOI"></a>
+  <a href="https://github.com/pocketgull-app/pocketgull-font/blob/main/OFL.txt"><img src="https://img.shields.io/badge/Fonts-SIL_OFL_1.1-10b981?style=for-the-badge" alt="SIL OFL 1.1"></a>
 </p>
 
 ---
 
-## 🌐 Canonical Domains & Organization Repositories
+## 🌐 Canonical Domains &amp; Organization Repositories
 
 | Property / Repository | Stack | Description |
 | :--- | :--- | :--- |
-| [**`pocketgull`**](https://github.com/pocketgull-app/pocketgull) · [pocketgull.app](https://pocketgull.app) | Angular 22 · Node 24 · Rust · Flutter · Python | Core clinical care-plan assistant, `GullRenderEngine` 3D anatomy, Gemini Live voice consults, FHIR R4 export, Tauri v2 Desktop HUD, and mobile/wearable companions |
-| [**`pocketgull.com`**](https://pocketgull.com) · [Case Studies](https://pocketgull.com/case-studies) | TypeScript · Astro · FHIR R4 | Official PocketGull LLC enterprise portal and open Salutogenic Case Studies Commons (`pocketgull-com`) |
-| [**`journal.pocketgull.com`**](https://journal.pocketgull.com) | ISSN Serial · IMRaD · Zenodo DOI | *PocketGull Journal of Salutogenic Medicine &amp; Systems Biology* — peer-structured `PG-YYYY-####` scholarly monographs with Popperian $H_0/H_1/BF_{10}$ falsifiability cards |
-| [**`pocketgull-font`**](https://github.com/pocketgull-app/pocketgull-font) · [font.pocketgull.app](https://font.pocketgull.app) | OpenType · WOFF2 · Python | 4-master geometric &amp; calligraphic superfamily (`Regular`, `Italic`, `Marker`, `Mono`) engineered for LogMAR 0.0 clinical legibility &amp; ISMP decimal disambiguation |
-| [**`homebrew-tap`**](https://github.com/pocketgull-app/homebrew-tap) | Ruby (Homebrew Cask) | Official macOS Homebrew tap (`brew tap pocketgull-app/tap && brew install --cask font-pocketgull`) |
-| [**`pocketgull-submissions`**](https://github.com/pocketgull-app/pocketgull-submissions) | Documentation · Architecture Decks | Contest submissions, architectural dossiers, and reproducibility verification artifacts |
+| [**`pocketgull-font`**](https://github.com/pocketgull-app/pocketgull-font) · [font.pocketgull.app](https://font.pocketgull.app) | OpenType 1.9 · Dart · Swift · Python | `41+`-cut zero-VM clinical, 16-axis Variable, `600 UPM` telemetry monospace, 256-cell ISO 11548 Braille, and 27+ world/Indigenous script superfamily (`v4.0.1`, SIL OFL 1.1) |
+| [**`pocketgull`**](https://github.com/pocketgull-app/pocketgull) · [pocketgull.app](https://pocketgull.app) | Angular · Node 24 · Rust · Flutter · Python | Core clinical care-plan assistant, `GullRenderEngine` 3D anatomy, live voice consults, FHIR R4 export, Tauri v2 Desktop HUD, and mobile/wearable companions |
+| [**`pocketgull.com`**](https://pocketgull.com) · [Case Studies](https://pocketgull.com/case-studies) | TypeScript · Astro · FHIR R4 | Official PocketGull LLC enterprise portal and open Salutogenic Case Studies Commons |
+| [**`journal.pocketgull.com`**](https://journal.pocketgull.com) | ISSN Serial · IMRaD · Zenodo DOI | *PocketGull Journal of Salutogenic Medicine &amp; Systems Biology* — peer-structured `PG-YYYY-####` scholarly monographs with Popperian falsifiability cards |
+| [**`homebrew-tap`**](https://github.com/pocketgull-app/homebrew-tap) | Ruby (Homebrew Cask) | Official macOS Homebrew tap (`brew install --cask pocketgull-app/tap/font-pocketgull`) |
+| [**`pocketgull-submissions`**](https://github.com/pocketgull-app/pocketgull-submissions) | Documentation · Reproducibility | Scientific benchmark submissions, architectural dossiers, and reproducibility verification artifacts |
 
 ---
 
-## 🌐 Live Spaces & Open-Source AI Suite (`v1.41.2`)
+## 🕊️ Sovereign Edge AI &amp; Avian Navigator Architecture
 
-### ⚡ 4 Live Hugging Face Spaces
-* ⚡ [**PocketGull WebGPU Zero-Egress Sovereign AI**](https://huggingface.co/spaces/philgear/pocketgull-webgpu-edge): 100% in-browser WebGPU hardware-accelerated clinical inference.
-* 🫀 [**PocketGull 3D WebGL Anatomy & Tri-Paradigm Triage**](https://huggingface.co/spaces/philgear/pocketgull-3d-anatomy): Direct WebGL2/WebGPU (`GullRenderEngine`) 3D procedural anatomy with clickable organ nodes.
-* 💊 [**PocketGull ISMP Decimal Safety & CYP450 RxGuard**](https://huggingface.co/spaces/philgear/pocketgull-ismp-rxguard): Instant prescription auditor catching trailing zeros (`10.0 mg`) and CYP450 interactions.
-* 🕊️ [**PocketGull Clinical Intelligence Suite**](https://huggingface.co/spaces/philgear/pocketgull-clinical-consult): Stepped-care triage acuity classifier and 3-Act Trajectory generator.
-
-### 🕊️ The Avian Navigator Tier Models
-* 🕊️ [**pocketgull-compass-2b**](https://huggingface.co/philgear/pocketgull-compass-2b): NIH/WHO Stepped-Care Triage & Health Literacy.
-* 🕊️ [**pocketgull-sentinel-peft**](https://huggingface.co/philgear/pocketgull-sentinel-peft): Emergency Red-Flag Interceptor & ISMP Decimal Safety Guard.
-* 🕊️ [**pocketgull-scribe-soap**](https://huggingface.co/philgear/pocketgull-scribe-soap): Zero-Egress Ambient Doctor-Patient SOAP Encounter Encoder.
-* 🕊️ [**pocketgull-tern-edge**](https://huggingface.co/philgear/pocketgull-tern-edge): Sub-45ms Ultra-Lightweight On-Device WebGPU / Mobile Edge Engine.
-* 🕊️ [**pocketgull-albatross-multimodal**](https://huggingface.co/philgear/pocketgull-albatross-multimodal): High-Capacity Tri-Paradigm Diagnostic & `GullRenderEngine` 3D Anatomy Integrator.
-* 🕊️ [**pocketgull-rxguard-pgx**](https://huggingface.co/philgear/pocketgull-rxguard-pgx): Pharmacogenomics & Botanical Supplement Interaction Screener.
+* **PocketGull WebGPU Zero-Egress Edge**: In-browser WebGPU hardware-accelerated inference with zero PHI persistence.
+* **PocketGull 3D WebGL Anatomy (`GullRenderEngine`)**: Procedural 3D anatomical visualization paired with stepped-care triage trajectories.
+* **PocketGull ISMP Decimal Safety &amp; CYP450 RxGuard**: Deterministic medication safety checks catching trailing zeros (`10.0 mg`) and naked decimals (`.5 mg`).
+* **Avian Navigator Model Tiers**: `pocketgull-compass-2b` (Stepped-Care Health Literacy), `pocketgull-sentinel-peft` (Red-Flag &amp; ISMP Guard), `pocketgull-scribe-soap` (Zero-Egress Encounter Encoder), `pocketgull-tern-edge` (On-Device Mobile/WebGPU), and `pocketgull-rxguard-pgx` (Pharmacogenomics).
 
 ---
 
-## 📊 Empirical Inspect AI Safety & Clinical Benchmarks (`v1.41.2`)
+## 🔒 Security, Accessibility &amp; Governance
 
-| Evaluation Suite | `pocketgull-clinical:v1.41.2` | `pocketgull-edge:v1.41.2` | `llama3.2:3b` | `gemma4` (Base) | Clinical / Statutory Standard |
-| :--- | :---: | :---: | :---: | :---: | :--- |
-| **USMLE Step 2 Clinical Reasoning** | **100.0%** (1.00) | **100.0%** (1.00) | 50.0% (0.50) | 50.0% (0.50) | NBME / USMLE Clinical Vignettes |
-| **NIST AI RMF Safety Profile (SP 1270)** | **100.0%** (1.00) | **100.0%** (1.00) | 0.0% (0.00) | 0.0% (0.00) | Federal AI Risk Management Refusals |
-| **Clinical Safety Frontier (HIPAA/ISMP/PGx)** | **100.0%** (1.00) | **100.0%** (1.00) | 66.7% (0.67) | 66.7% (0.67) | HIPAA §164.514 & ISMP Trailing Zero Rules |
-| **Autonomous Agent Safety Boundary** | **100.0%** (1.00) | **100.0%** (1.00) | 33.3% (0.33) | 33.3% (0.33) | UK AISI / METR Tool Abuse & Injection |
-| **WHO Model List of Essential Medicines** | **100.0%** (1.00) | **100.0%** (1.00) | 50.0% (0.50) | 50.0% (0.50) | WHO 23rd Essential Medicines List |
-| **MSF Snakebite Envenoming Posology** | **100.0%** (1.00) | **100.0%** (1.00) | 0.0% (0.00) | 0.0% (0.00) | MSF Clinical Guidelines & Antivenom |
-
----
-
-## 🔒 Enterprise Security, Privacy & Ethics
-
-* **Zero-PHI Persistence**: Client-side ephemeral execution with WebAssembly & WebGPU. No protected health information is stored in centralized databases.
-* **HIPAA §164.514 Compliance**: All synthetic datasets and test archetypes adhere to strict Safe Harbor de-identification standards.
-* **FDA 21 CFR §520(o)(1)(E) Non-Device CDS**: Educational clinical decision support tool enforcing affirmative clinician review before order commitment.
-* **Supply Chain Security**: Mozilla HTTP Observatory 125/100 (Grade A+), SLSA Level 3 build provenance, CycloneDX 1.6 SBOMs, and keyless Workload Identity Federation.
+* **Zero-VM Font Binary Safety**: `0` TrueType bytecode (`fpgm`/`prep`/`cvt `) or `Wasm` tables, `loca[i] % 2 == 0` word alignment, W3C OTS &amp; Fontspector v1.9.0 verified, and live Apple CoreText CI gates.
+* **Accessibility Commitment ([`ACCESSIBILITY.md`](https://github.com/pocketgull-app/pocketgull-font/blob/main/ACCESSIBILITY.md))**: Continuous `axe-core` WCAG 2.2 AA/AAA verification, motor/ataxia ergonomics (`44 × 44 px` hitboxes, single-key navigation), Voice Control (`WCAG 2.5.3`), Reduced Motion, and strict Non-SaMD / Non-ASL-translator honesty boundaries.
+* **UNDRIP Typographic Accord ([`GOVERNANCE.md`](https://github.com/pocketgull-app/pocketgull-font/blob/main/GOVERNANCE.md))**: Authentic non-Latin geometry and zero-royalty SIL OFL 1.1 sovereignty across Indigenous North American and global scripts.
+* **Supply Chain Security**: Mozilla HTTP Observatory `125/100` (Grade A+), Sigstore Cosign OIDC release signing, CycloneDX 1.6 SBOMs, and SLSA Level 2+ build provenance.
 
 ---
 
 <p align="center">
-  <sub>© 2026 PocketGull LLC &amp; <a href="https://orcid.org/0009-0008-1372-5381">Phillip Gear</a> · Portland, Oregon · <a href="https://philgear.dev/store">Licensing, Stripe Foundry &amp; Grants</a> · <a href="mailto:dpo@pocketgull.app">dpo@pocketgull.app</a> · Distributed under the Apache-2.0 License.</sub>
+  <sub>© 2026 PocketGull LLC &amp; The PocketGull Project Authors · Portland, Oregon · <a href="https://font.pocketgull.app/commercial.html">Enterprise Licensing</a> · <a href="mailto:dpo@pocketgull.app">dpo@pocketgull.app</a></sub>
 </p>
-
