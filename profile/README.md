@@ -21,7 +21,7 @@
 
 | Property / Repository | Stack | Description |
 | :--- | :--- | :--- |
-| [**`pocketgull-font`**](https://github.com/pocketgull-app/pocketgull-font) · [font.pocketgull.app](https://font.pocketgull.app) | OpenType 1.9 · Dart · Swift · Python | `41+`-cut zero-VM clinical, 16-axis Variable, `600 UPM` telemetry monospace, 256-cell ISO 11548 Braille, and 27+ world/Indigenous script superfamily (`v4.0.1`, SIL OFL 1.1) |
+| [**`pocketgull-font`**](https://github.com/pocketgull-app/pocketgull-font) · [font.pocketgull.app](https://font.pocketgull.app) | OpenType 1.9 · Dart · Swift · Python | `41+`-cut zero-VM clinical, 16-axis Variable, `600 UPM` telemetry monospace, 256-cell ISO 11548 Braille, and 27+ world/Indigenous script superfamily (`v4.1.0`, SIL OFL 1.1) |
 | [**`pocketgull`**](https://github.com/pocketgull-app/pocketgull) · [pocketgull.app](https://pocketgull.app) | Angular · Node 24 · Rust · Flutter · Python | Core clinical care-plan assistant, `GullRenderEngine` 3D anatomy, live voice consults, FHIR R4 export, Tauri v2 Desktop HUD, and mobile/wearable companions |
 | [**`pocketgull.com`**](https://pocketgull.com) · [Case Studies](https://pocketgull.com/case-studies) | TypeScript · Astro · FHIR R4 | Official PocketGull LLC enterprise portal and open Salutogenic Case Studies Commons |
 | [**`journal.pocketgull.com`**](https://journal.pocketgull.com) | ISSN Serial · IMRaD · Zenodo DOI | *PocketGull Journal of Salutogenic Medicine &amp; Systems Biology* — peer-structured `PG-YYYY-####` scholarly monographs with Popperian falsifiability cards |
